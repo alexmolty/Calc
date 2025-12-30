@@ -51,7 +51,6 @@ class CalculatorTest {
     void calculateDivisionByZero() {
         BigDecimal a1 = new BigDecimal("10");
         BigDecimal b1 = new BigDecimal("0");
-
         assertThrows(ArithmeticException.class, () -> Calculator.calculate(a1, b1, "/"));
     }
 

@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 import java.math.RoundingMode;
 
 public class Calculator {
-    public static void main(String[] args) {
+    static void main(String[] args) {
         if (args.length != 3) {
             throw new IllegalArgumentException("Invalid number of arguments. Expected 3, got " + args.length);
         }
